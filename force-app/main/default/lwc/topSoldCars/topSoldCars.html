@@ -1,0 +1,28 @@
+<template>
+    <lightning-button label="Show Top Sold Cars" onclick={handleButtonClick} class="btn"></lightning-button>
+    <template if:true={showCars}>
+        <div class="slds-grid slds-gutters container ">
+            <div class="slds-col goldbg ">
+                <div class="slds-p-around_medium">
+                    <h3>Top Sold Car 1</h3>
+                    <h3>{topCar1.Name}</h3>
+                    <p>Sold: {topCar1.carCount}</p>
+                </div>
+            </div>
+            <div class="slds-col silverbg">
+                <div class="slds-p-around_medium">
+                    <h3>Top Sold Car 2</h3>
+                    <h3>{topCar2.Name}</h3>
+                    <p>Sold: {topCar2.carCount}</p>
+                </div>
+            </div>
+            <div class="slds-col bronzebg">
+                <div class="slds-p-around_medium">
+                    <h3>Top Sold Car 3</h3>
+                    <h3>{topCar3.Name}</h3>
+                    <p>Sold: {topCar3.carCount}</p>
+                </div>
+            </div>
+        </div>
+    </template>
+</template>

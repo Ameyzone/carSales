@@ -1,0 +1,11 @@
+<template>
+  <lightning-card title="Register for Test Drive">
+    <div class="slds-p-around_medium">
+      <lightning-input label="Customer Name" value={customerName} onchange={handleInputChange} data-id="customerName"></lightning-input>
+      <lightning-input label="Email" value={email} onchange={handleInputChange} data-id="email"></lightning-input>
+      <lightning-input-field field-name="Model__c"></lightning-input-field> <!-- This is the lookup field -->
+      <lightning-input label="Date and Time" type="datetime-local" value={dateAndTime} onchange={handleInputChange} data-id="dateAndTime"></lightning-input>
+      <lightning-button label="Submit" onclick={handleSubmit}></lightning-button>
+    </div>
+  </lightning-card>
+</template>

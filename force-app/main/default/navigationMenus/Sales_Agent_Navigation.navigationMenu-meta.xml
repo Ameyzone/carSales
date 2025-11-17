@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<NavigationMenu xmlns="http://soap.sforce.com/2006/04/metadata">
+    <container>New Car Sales</container>
+    <containerType>Network</containerType>
+    <label>Sales Agent Navigation</label>
+    <navigationMenuItem>
+        <label>New Payment</label>
+        <position>1</position>
+        <publiclyAvailable>false</publiclyAvailable>
+        <target>/flow/Online_Payment_Portal</target>
+        <type>InternalLink</type>
+    </navigationMenuItem>
+    <navigationMenuItem>
+        <label>Cancel Booking</label>
+        <position>2</position>
+        <publiclyAvailable>false</publiclyAvailable>
+        <target>/flow/Vehicle_Booking_Cancellation</target>
+        <type>InternalLink</type>
+    </navigationMenuItem>
+    <navigationMenuItem>
+        <label>Vehicles Booked</label>
+        <position>3</position>
+        <publiclyAvailable>false</publiclyAvailable>
+        <target>Vehicle_Booking__c</target>
+        <type>SalesforceObject</type>
+    </navigationMenuItem>
+    <navigationMenuItem>
+        <label>Test Drives</label>
+        <position>4</position>
+        <publiclyAvailable>false</publiclyAvailable>
+        <target>Test_Drive__c</target>
+        <type>SalesforceObject</type>
+    </navigationMenuItem>
+    <navigationMenuItem>
+        <label>Vehicle</label>
+        <position>5</position>
+        <publiclyAvailable>false</publiclyAvailable>
+        <target>Vehicle__c</target>
+        <type>SalesforceObject</type>
+    </navigationMenuItem>
+    <navigationMenuItem>
+        <label>Invoice</label>
+        <position>6</position>
+        <publiclyAvailable>false</publiclyAvailable>
+        <target>Invoice__c</target>
+        <type>SalesforceObject</type>
+    </navigationMenuItem>
+</NavigationMenu>

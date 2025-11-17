@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Audience xmlns="http://soap.sforce.com/2006/04/metadata">
+    <audienceName>Customer</audienceName>
+    <container>Sales Car</container>
+    <criteria>
+        <criterion>
+            <criteriaNumber>1</criteriaNumber>
+            <criterionValue>
+                <entityField>Profile.Name</entityField>
+                <entityType>User</entityType>
+                <fieldValue>Customer</fieldValue>
+            </criterionValue>
+            <operator>Equal</operator>
+            <type>FieldBased</type>
+        </criterion>
+        <criterion>
+            <criteriaNumber>2</criteriaNumber>
+            <criterionValue>
+                <entityField>Profile.Description</entityField>
+                <entityType>User</entityType>
+                <fieldValue>Amey Ashtankar Customer</fieldValue>
+            </criterionValue>
+            <operator>Equal</operator>
+            <type>FieldBased</type>
+        </criterion>
+        <criterion>
+            <criteriaNumber>3</criteriaNumber>
+            <criterionValue>
+                <profile>customer community login user</profile>
+            </criterionValue>
+            <operator>Equal</operator>
+            <type>Profile</type>
+        </criterion>
+    </criteria>
+    <formulaFilterType>AnyCriterionMatches</formulaFilterType>
+    <isDefaultAudience>false</isDefaultAudience>
+    <targets>
+        <target>
+            <groupName>3cead8e8-ba86-47be-b2ca-c97560fa82b7$#$b31023b6-2ab3-470f-9766-477d24f12ee3</groupName>
+            <priority>1</priority>
+            <targetType>ExperienceVariation</targetType>
+            <targetValue>Customer_HTML_Editor_Component</targetValue>
+        </target>
+        <target>
+            <groupName>3cead8e8-ba86-47be-b2ca-c97560fa82b7$#$0b932d83-c810-42f5-bec1-e5b4f7f48433</groupName>
+            <priority>1</priority>
+            <targetType>ExperienceVariation</targetType>
+            <targetValue>Customer_Featured_Topics_Feeds_Component</targetValue>
+        </target>
+        <target>
+            <groupName>0d0e3e3a-721c-48c8-902e-ea1f51181c0b</groupName>
+            <priority>4</priority>
+            <targetType>ExperienceVariation</targetType>
+            <targetValue>Home_Customer_Page</targetValue>
+        </target>
+        <target>
+            <groupName>c5d84eba-94f7-45c3-9277-4a77d2653bd7$#$2448ad5c-6b02-4a84-86cb-08054438e3a3</groupName>
+            <priority>4</priority>
+            <targetType>ExperienceVariation</targetType>
+            <targetValue>Default_Theme_Navigation_Menu_3_Component_Properties</targetValue>
+        </target>
+    </targets>
+</Audience>

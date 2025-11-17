@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<NavigationMenu xmlns="http://soap.sforce.com/2006/04/metadata">
+    <container>New Car Sales</container>
+    <containerType>Network</containerType>
+    <label>Customer</label>
+    <navigationMenuItem>
+        <label>Book A Test Drive</label>
+        <menuItemBranding>
+            <tileImage>cuteminimalistcartoonmantestdriving</tileImage>
+        </menuItemBranding>
+        <position>1</position>
+        <publiclyAvailable>false</publiclyAvailable>
+        <target>/flow/Store_Test_Drive</target>
+        <type>InternalLink</type>
+    </navigationMenuItem>
+    <navigationMenuItem>
+        <label>Our Garage</label>
+        <menuItemBranding>
+            <tileImage>X966911_79878OFWPHM352</tileImage>
+        </menuItemBranding>
+        <position>2</position>
+        <publiclyAvailable>false</publiclyAvailable>
+        <target>/featured-cars</target>
+        <type>InternalLink</type>
+    </navigationMenuItem>
+    <navigationMenuItem>
+        <label>Register Complaint</label>
+        <menuItemBranding>
+            <tileImage>manwearingheadsetisholdingclipboard</tileImage>
+        </menuItemBranding>
+        <position>3</position>
+        <publiclyAvailable>false</publiclyAvailable>
+        <target>/flow/Car_sales_Complaint_Flow</target>
+        <type>InternalLink</type>
+    </navigationMenuItem>
+</NavigationMenu>

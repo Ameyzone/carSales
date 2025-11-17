@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>PreventResaleIfSold</fullName>
+    <active>false</active>
+    <description>Prevents a vehicle from being put up for sale again if it is already sold</description>
+    <errorConditionFormula>AND(    ISPICKVAL(Sale_Status__c, &quot;Available&quot;),    ISCHANGED(Sale_Status__c),    NOT(ISPICKVAL(PRIORVALUE(Sale_Status__c), &quot;Resale&quot;)))</errorConditionFormula>
+    <errorMessage>A vehicle that is sold cannot be put up for sale again, but it can be marked for resale.</errorMessage>
+</ValidationRule>

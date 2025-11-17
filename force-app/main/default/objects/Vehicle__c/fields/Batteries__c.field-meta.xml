@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Batteries__c</fullName>
+    <label>Batteries</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>Category__c</controllingField>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Lead-Acid</fullName>
+                <default>false</default>
+                <label>Lead-Acid</label>
+            </value>
+            <value>
+                <fullName>Gel Cell</fullName>
+                <default>false</default>
+                <label>Gel Cell</label>
+            </value>
+            <value>
+                <fullName>Lithium-Ion</fullName>
+                <default>false</default>
+                <label>Lithium-Ion</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>Electric</controllingFieldValue>
+            <valueName>Lead-Acid</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Electric</controllingFieldValue>
+            <valueName>Gel Cell</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Electric</controllingFieldValue>
+            <valueName>Lithium-Ion</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

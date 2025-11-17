@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Vehicle_Type__c</fullName>
+    <label>Vehicle Type</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>BMW</fullName>
+                <default>false</default>
+                <label>BMW</label>
+            </value>
+            <value>
+                <fullName>Merc</fullName>
+                <default>false</default>
+                <label>Merc</label>
+            </value>
+            <value>
+                <fullName>Honda</fullName>
+                <default>false</default>
+                <label>Honda</label>
+            </value>
+            <value>
+                <fullName>Hyndai</fullName>
+                <default>false</default>
+                <label>Hyndai</label>
+            </value>
+            <value>
+                <fullName>Mercedes-Benz S-Class</fullName>
+                <default>false</default>
+                <label>Mercedes-Benz S-Class</label>
+            </value>
+            <value>
+                <fullName>Porsche Taycan</fullName>
+                <default>false</default>
+                <label>Porsche Taycan</label>
+            </value>
+            <value>
+                <fullName>Audi Q5</fullName>
+                <default>false</default>
+                <label>Audi Q5</label>
+            </value>
+            <value>
+                <fullName>Ford F-150</fullName>
+                <default>false</default>
+                <label>Ford F-150</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

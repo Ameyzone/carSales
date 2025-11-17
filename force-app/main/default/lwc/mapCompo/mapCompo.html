@@ -1,0 +1,17 @@
+<template>
+    <lightning-card title="Dealership Locations" icon-name="standard:location">
+        <lightning-map 
+            map-markers={mapMarkers} 
+            markers-title="Dealerships" 
+            onmarkerselect={handleMarkerSelect}>
+        </lightning-map>
+        <!-- <template if:true={selectedLocation}>
+            <div class="slds-m-top_medium">
+                <lightning-button label="Get Directions" 
+                                  onclick={getDirections} 
+                                  variant="brand">
+                </lightning-button>
+            </div>
+        </template> -->
+    </lightning-card>
+</template>

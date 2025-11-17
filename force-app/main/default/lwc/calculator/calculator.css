@@ -1,0 +1,7 @@
+.input-column {
+    padding-right: 1rem; /* Adjust the value as needed for spacing */
+}
+
+.input-column:last-child {
+    padding-right: 0; /* Remove padding from the last column */
+}

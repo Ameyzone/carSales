@@ -1,0 +1,32 @@
+.slds-card {
+    margin: 1rem;
+    padding: 1rem;
+    border: 1px solid #d8dde6;
+    border-radius: 0.25rem;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+
+
+.vehicle-image {
+    width: 100px;
+    height: auto;
+    border-radius: 0.25rem;
+}
+
+.slds-modal__container {
+    max-width: 40rem;
+}
+
+.slds-modal__header {
+    background-color: #0070d2;
+    color: white;
+}
+
+.slds-modal__content {
+    background-color: #f4f6f9;
+}
+
+.slds-modal__footer {
+    background-color: #f4f6f9;
+}

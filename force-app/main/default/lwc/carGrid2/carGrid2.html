@@ -1,0 +1,20 @@
+<template>
+    <lightning-card title="Car Showcase">
+        <div class="slds-grid slds-wrap slds-gutters">
+            <!-- Loop through each car in the cars array -->
+            <template for:each={cars} for:item="car">
+                <div key={car.id} class="slds-col slds-size_1-of-3 slds-p-around_small">
+                    <lightning-card class="car-card">
+                        <!-- Image of the car -->
+                        <img src={car.imageUrl} alt={car.name} class="car-image"/>
+                        <div class="slds-p-around_small">
+                            <h3>{car.name}</h3>
+                            <p>Category: {car.category}</p>
+                            <p>Price: {car.price}</p>
+                        </div>
+                    </lightning-card>
+                </div>
+            </template>
+        </div>
+    </lightning-card>
+</template>

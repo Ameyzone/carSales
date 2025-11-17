@@ -1,0 +1,23 @@
+<template>
+    <lightning-card title="Find Vehicle Status">
+        <lightning-combobox
+            name="saleStatus"
+            label="Select Sale Status"
+            value={selectedStatus}
+            placeholder="Select Status"
+            options={statusOptions}
+            onchange={handleStatusChange} class="slds-p-around_medium">
+        </lightning-combobox>
+        
+        <template if:true={showDataTable}>
+            <lightning-datatable
+                key-field="Id"
+                data={vehicles.data}
+                columns={columns} hide-checkbox-column="true">
+            </lightning-datatable>
+        </template>
+        <template if:true={vehicles.error}>
+            <p>{vehicles.error}</p>
+        </template>
+    </lightning-card>
+</template>

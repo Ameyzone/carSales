@@ -1,0 +1,37 @@
+.goldbg{
+    background-color: gold;
+    margin-top: 10px;
+    text-align: center;
+    font-size: large;
+    border-radius: 10px;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+}
+ 
+.silverbg {
+    background-color: silver;
+    margin-top: 10px;
+    text-align: center;
+    font-size: large;
+    margin-left: 10px;
+    margin-right: 10px;
+    border-radius: 10px;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+}
+ 
+.bronzebg{
+    background-color: #cd7f32;
+    margin-top: 10px;
+    text-align: center;
+    font-size: large;
+    border-radius: 10px;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+}
+ 
+.container {
+    padding: 10px;
+}
+.btn{
+    align-items: center;
+     margin:40%;
+    padding: 50px;
+}

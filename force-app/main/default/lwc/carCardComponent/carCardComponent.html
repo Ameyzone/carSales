@@ -1,0 +1,44 @@
+<template>
+    <lightning-card title="Cars">
+        <div class="slds-grid slds-wrap slds-gutters">
+            <template for:each={cars} for:item="car">
+                <div key={car.Id} class="slds-col slds-size_1-of-3 slds-p-around_small">
+                    <lightning-card title={car.Name} onclick={handleCardClick} data-id={car.Id} class="slds-var-p-around_medium card" style="border: 1px bold black;">
+                        <div class="slds-media slds-media_center">
+                            <div class="slds-media__figure">
+                                <!-- <img src={getStaticResourceUrl(car.Image_File_Name__c)} alt={car.Name} class="vehicle-image"/> -->
+                            </div>
+                            <div class="slds-media__body">
+                                <p class="slds-text-heading_small">Price: {car.On_Road_Price__c}</p>
+                                <p class="slds-text-body_regular">Fuel Type: {car.Fuel_Type__c}</p>
+                            </div>
+                        </div>
+                    </lightning-card>
+                </div>
+            </template>
+        </div>
+    </lightning-card>
+
+    <template if:true={isModalOpen}>
+        <section role="dialog" tabindex="-1" class="slds-modal slds-fade-in-open">
+            <div class="slds-modal__container">
+                <header class="slds-modal__header">
+                    <button class="slds-button slds-button_icon slds-modal__close slds-button_icon-inverse" title="Close" onclick={closeModal}>
+                        <lightning-icon icon-name="utility:close" alternative-text="close" size="small"></lightning-icon>
+                        <span class="slds-assistive-text">Close</span>
+                    </button>
+                    <h2 class="slds-text-heading_medium">{selectedCar.Name}</h2>
+                </header>
+                <div class="slds-modal__content slds-p-around_medium">
+                    <!-- <img src={getStaticResourceUrl(selectedCar.Image_File_Name__c)} alt={selectedCar.Name} class="vehicle-image"/> -->
+                    <p class="slds-text-heading_small">Price: {selectedCar.On_Road_Price__c}</p>
+                    <p class="slds-text-body_regular">Fuel Type: {selectedCar.Fuel_Type__c}</p>
+                </div>
+                <footer class="slds-modal__footer">
+                    <button class="slds-button slds-button_neutral" onclick={closeModal}>Close</button>
+                </footer>
+            </div>
+        </section>
+        <div class="slds-backdrop slds-backdrop_open"></div>
+    </template>
+</template>

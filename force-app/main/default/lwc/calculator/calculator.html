@@ -1,0 +1,30 @@
+<template>
+    <lightning-card title="Payment Calculator" icon-name="utility:money">
+        <div class="slds-m-around_medium">
+            <div class="slds-grid slds-wrap">
+                <div class="slds-col slds-size_1-of-2 input-column">
+                    <lightning-input label="Car Price (₹)" value={carPrice} type="number" onchange={handleInputChange} data-id="carPrice"></lightning-input>
+                </div>
+                <div class="slds-col slds-size_1-of-2 input-column">
+                    <lightning-input label="Down Payment (₹)" value={downPayment} type="number" onchange={handleInputChange} data-id="downPayment"></lightning-input>
+                </div>
+                <div class="slds-col slds-size_1-of-2 input-column">
+                    <lightning-input label="Interest Rate (%)" value={interestRate} type="number" onchange={handleInputChange} data-id="interestRate"></lightning-input>
+                </div>
+                <div class="slds-col slds-size_1-of-2 input-column">
+                    <lightning-input label="Loan Term (Months)" value={loanTerm} type="number" onchange={handleInputChange} data-id="loanTerm"></lightning-input>
+                </div>
+            </div>
+            
+            <div class="slds-m-top_medium">
+                <lightning-button label="Calculate Payment" onclick={calculatePayment} variant="brand"></lightning-button>
+            </div>
+            
+            <template if:true={monthlyPayment}>
+                <div class="slds-m-top_medium">
+                    <h3>Estimated Monthly Payment: <strong>₹{monthlyPayment}</strong></h3>
+                </div>
+            </template>
+        </div>
+    </lightning-card>
+</template>

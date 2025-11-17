@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ManagedTopics xmlns="http://soap.sforce.com/2006/04/metadata">
+    <managedTopic>
+        <fullName>New Car Sales.Content:Customer Service</fullName>
+        <managedTopicType>Content</managedTopicType>
+        <name>Customer Service</name>
+        <parentName></parentName>
+        <position>0</position>
+        <topicDescription> </topicDescription>
+    </managedTopic>
+    <managedTopic>
+        <fullName>New Car Sales.Featured:Customer Service</fullName>
+        <managedTopicType>Featured</managedTopicType>
+        <name>Customer Service</name>
+        <parentName></parentName>
+        <position>2</position>
+        <topicDescription> </topicDescription>
+    </managedTopic>
+    <managedTopic>
+        <fullName>New Car Sales.Featured:Financing Details</fullName>
+        <managedTopicType>Featured</managedTopicType>
+        <name>Financing Details</name>
+        <parentName></parentName>
+        <position>1</position>
+        <topicDescription> </topicDescription>
+    </managedTopic>
+    <managedTopic>
+        <fullName>New Car Sales.Featured:Paper Work</fullName>
+        <managedTopicType>Featured</managedTopicType>
+        <name>Paper Work</name>
+        <parentName></parentName>
+        <position>0</position>
+        <topicDescription> </topicDescription>
+    </managedTopic>
+    <managedTopic>
+        <fullName>New Car Sales.Navigational:Customer Service</fullName>
+        <managedTopicType>Navigational</managedTopicType>
+        <name>Customer Service</name>
+        <parentName></parentName>
+        <position>0</position>
+        <topicDescription> </topicDescription>
+    </managedTopic>
+    <managedTopic>
+        <fullName>New Car Sales.Navigational:Financing Details</fullName>
+        <managedTopicType>Navigational</managedTopicType>
+        <name>Financing Details</name>
+        <parentName></parentName>
+        <position>1</position>
+        <topicDescription> </topicDescription>
+    </managedTopic>
+    <managedTopic>
+        <fullName>New Car Sales.Navigational:Paper Work</fullName>
+        <managedTopicType>Navigational</managedTopicType>
+        <name>Paper Work</name>
+        <parentName></parentName>
+        <position>2</position>
+        <topicDescription> </topicDescription>
+    </managedTopic>
+</ManagedTopics>

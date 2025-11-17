@@ -1,0 +1,45 @@
+.fixed-size {
+    width: 200px; 
+    height: 250px; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.car-container {
+    text-align: center;
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+
+.car-image {
+    width: 100%;
+    height: 80%; 
+    object-fit: cover;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    background-color: aliceblue;
+    border: 10px;
+    border-radius: 10px;
+}
+
+.car-details {
+    display: none;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 80%; 
+    background-color: rgba(0, 0, 0, 0.5); 
+    color: white;
+    padding: 10px;
+    border-radius: 10px;
+    box-sizing: border-box;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    font-size: 1.2em; 
+}

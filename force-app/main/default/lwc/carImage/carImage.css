@@ -1,0 +1,23 @@
+.image-container {
+    position: relative;
+    display: inline-block;
+    overflow: hidden;
+    border: 3px solid #0000008e;
+    padding: 10px;
+    border-radius: 8px;
+    
+}
+
+.image-container img {
+    width: 100%;
+    height: auto;
+    opacity: 0;
+    transition: opacity 0.5s ease-in-out; /* Fade transition */
+}
+
+.imgs {
+    height: 800px;
+    width: 800px;
+    border-radius: 8px;
+
+}

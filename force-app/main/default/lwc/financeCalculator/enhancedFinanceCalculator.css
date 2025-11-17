@@ -1,0 +1,35 @@
+.slds-card {
+    background-color: #f4f6f9;
+}
+
+.slds-text-heading_medium {
+    color: #0070d2;
+}
+
+.slds-box {
+    padding: 1rem;
+    border-radius: 0.25rem;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.slds-button_brand {
+    background-color: #0070d2;
+    border-color: #005fb2;
+}
+
+.custom-button {
+    background-color: #0070d2;
+    border-color: #005fb2;
+    color: white;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+.custom-button:hover {
+    background-color: #005fb2;
+    transform: scale(1.05);
+}
+
+.custom-button:active {
+    background-color: #004a99;
+    transform: scale(0.95);
+}

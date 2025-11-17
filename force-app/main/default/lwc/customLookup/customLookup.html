@@ -1,0 +1,12 @@
+<template>
+    <lightning-input type="text" label={label} value={searchKey} onchange={handleSearchKeyChange}></lightning-input>
+    <template if:true={searchResults}>
+        <ul class="slds-box slds-m-top_small">
+            <template for:each={searchResults} for:item="result">
+                <li key={result.Id} class="slds-item">
+                    <a href="javascript:void(0);" data-id={result.Id} onclick={handleSelect}>{result.Name}</a>
+                </li>
+            </template>
+        </ul>
+    </template>
+</template>

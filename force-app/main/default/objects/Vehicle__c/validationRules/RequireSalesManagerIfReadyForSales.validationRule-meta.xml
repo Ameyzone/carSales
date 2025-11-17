@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>RequireSalesManagerIfReadyForSales</fullName>
+    <active>true</active>
+    <description>Ensures a Sales Manager is assigned if the vehicle is ready for sales</description>
+    <errorConditionFormula>AND(
+    Ready_for_Sales__c= TRUE,
+    ISBLANK(Sales_Manager__c)
+)</errorConditionFormula>
+    <errorMessage>A Sales Manager must be assigned if the vehicle is ready for sales</errorMessage>
+</ValidationRule>

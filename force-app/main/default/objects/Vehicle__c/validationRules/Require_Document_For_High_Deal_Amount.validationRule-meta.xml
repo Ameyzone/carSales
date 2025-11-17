@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Require_Document_For_High_Deal_Amount</fullName>
+    <active>false</active>
+    <description>Provide a brief description, like “Requires document attachment if deal amount exceeds the set limit</description>
+    <errorConditionFormula>AND(
+    On_Road_Price__c &gt; 100000,
+    ISBLANK(TRIM(Proof_Of_Income__c))
+)</errorConditionFormula>
+    <errorMessage>Please attach relevant documents (e.g., proof of income or credit reports) when the deal amount exceeds 100,000.</errorMessage>
+</ValidationRule>

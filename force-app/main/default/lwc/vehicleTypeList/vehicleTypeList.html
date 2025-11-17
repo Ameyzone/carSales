@@ -1,0 +1,20 @@
+<template >
+    <lightning-card title="Find Vehicle Type">
+        <lightning-combobox 
+            name="vehicleType"
+            label="Select Vehicle Type"
+            value={selectedType}
+            placeholder="Select Type"
+            options={typeOptions}
+            onchange={handleTypeChange} class="slds-p-around_medium">
+        </lightning-combobox>
+    
+        <template if:true={showDataTable}>
+            <lightning-datatable
+                key-field="Id"
+                data={vehicles}
+                columns={columns} hide-checkbox-column="true">
+            </lightning-datatable>
+        </template>
+    </lightning-card>
+</template>
