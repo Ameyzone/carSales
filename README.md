@@ -1,18 +1,68 @@
-# Salesforce DX Project: Next Steps
+# Car Sales System
 
-Now that you’ve created a Salesforce DX project, what’s next? Here are some documentation resources to get you started.
+## Overview
+SCHEMA
+<img width="975" height="789" alt="image" src="https://github.com/user-attachments/assets/b422fad0-7ec8-437e-aafc-23614d61ada1" />
 
-## How Do You Plan to Deploy Your Changes?
+## Features
+- Vehicle Management: Track details like name, model, type (automatic/manual), and price.
+- Sales Process: Manage vehicle bookings, sales, and invoices.
+- Test Drive Booking: Schedule and track test drives.
+- Complaint Handling: Log and resolve customer complaints.
+- Reports & Dashboards: Monitor closed deals, expected revenue, vehicle availability, and conversion rates.
 
-Do you want to deploy a set of changes, or create a self-contained application? Choose a [development model](https://developer.salesforce.com/tools/vscode/en/user-guide/development-models).
+## Schema Overview
+Objects included:
+- Vehicle
+- Customer
+- Model
+- Invoices
+- Complaints
+- Vehicle Sales
+- Vehicle Booking
+- Test Drive
 
-## Configure Your Salesforce DX Project
+### Relationships
+- Vehicle ↔ Vehicle Booking
+- Vehicle ↔ Vehicle Sales
+- Vehicle ↔ Case
+- Vehicle Booking ↔ Vehicle Sales
+- Vehicle Sales ↔ Invoice
 
-The `sfdx-project.json` file contains useful configuration information for your project. See [Salesforce DX Project Configuration](https://developer.salesforce.com/docs/atlas.en-us.sfdx_dev.meta/sfdx_dev/sfdx_dev_ws_config.htm) in the _Salesforce DX Developer Guide_ for details about this file.
+## Validation Rules
+- Prevent resale of vehicles.
+- Require documents for high-value deals.
+- Mandatory Sales Manager approval for ready-to-sale vehicles.
+- Sales Agents cannot apply discounts exceeding 10%.
+- Restrict feature changes when vehicle availability is zero.
 
-## Read All About It
+## Flows
+- Payment Portal
+- Vehicle Booking
+- Test Drive Scheduling
+- Complaint Management
 
-- [Salesforce Extensions Documentation](https://developer.salesforce.com/tools/vscode/)
-- [Salesforce CLI Setup Guide](https://developer.salesforce.com/docs/atlas.en-us.sfdx_setup.meta/sfdx_setup/sfdx_setup_intro.htm)
-- [Salesforce DX Developer Guide](https://developer.salesforce.com/docs/atlas.en-us.sfdx_dev.meta/sfdx_dev/sfdx_dev_intro.htm)
-- [Salesforce CLI Command Reference](https://developer.salesforce.com/docs/atlas.en-us.sfdx_cli_reference.meta/sfdx_cli_reference/cli_reference.htm)
+## Reports & Dashboards
+- Closed deals and expected revenue by stage.
+- Vehicle availability and booking status.
+- Lead conversion and conversion rate.
+- Test drive reports.
+
+## Tech Stack
+- Platform: Salesforce
+- Objects & Relationships: Custom schema for car sales operations.
+- Automation: Flows and validation rules.
+- Analytics: Reports and dashboards.
+
+## Prerequisites
+- Salesforce Developer Account
+- Basic knowledge of Salesforce objects and flows
+
+## Installation Steps
+1. Clone the repository:
+   ```bash
+   git clone <repository-url>
+   ```
+2. Import the Salesforce components into your org.
+3. Configure user roles and permissions.
+4. Deploy flows and validation rules.
